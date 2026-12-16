@@ -2,8 +2,8 @@
   "hdfilmcehennemi": {
     "name": "Hdfilmcehennemi",
     "url": "https://hdfilmcehennemiizle.net",
-    "latencyMs": 1978,
-    "verifiedAt": "2026-12-15T05:33:41.756Z",
+    "latencyMs": 1561,
+    "verifiedAt": "2026-12-16T03:53:15.947Z",
     "mirrorCount": 1,
     "status": "ONLINE"
   },
@@ -11,80 +11,80 @@
     "name": "FullHDFilmizlesene",
     "url": "https://www.fullhdfilmizlesene.live",
     "latencyMs": 9999,
-    "verifiedAt": "2026-12-15T05:33:41.990Z",
+    "verifiedAt": "2026-12-16T03:53:16.388Z",
     "mirrorCount": 0,
     "status": "FALLBACK"
   },
   "filmmakinesi": {
     "name": "FilmMakinesi",
     "url": "https://filmmakinesi.vip",
-    "latencyMs": 254,
-    "verifiedAt": "2026-12-15T05:33:42.248Z",
+    "latencyMs": 312,
+    "verifiedAt": "2026-12-16T03:53:16.702Z",
     "mirrorCount": 1,
     "status": "ONLINE"
   },
   "dizipal": {
     "name": "Dizipal",
     "url": "https://dizibal.org",
-    "latencyMs": 880,
-    "verifiedAt": "2026-12-15T05:33:45.751Z",
+    "latencyMs": 728,
+    "verifiedAt": "2026-12-16T03:53:20.203Z",
     "mirrorCount": 1,
     "status": "ONLINE"
   },
   "jetfilmizle": {
     "name": "JetFilmizle",
-    "url": "https://jetfilmizle.net",
-    "latencyMs": 9999,
-    "verifiedAt": "2026-12-15T05:33:45.948Z",
-    "mirrorCount": 0,
-    "status": "FALLBACK"
+    "url": "https://jetfilmizle.eu",
+    "latencyMs": 521,
+    "verifiedAt": "2026-12-16T03:53:20.792Z",
+    "mirrorCount": 4,
+    "status": "ONLINE"
   },
   "sezonlukdizi": {
     "name": "SezonlukDizi",
-    "url": "https://sezonlukdizi8.com",
-    "latencyMs": 9999,
-    "verifiedAt": "2026-12-15T05:33:47.161Z",
-    "mirrorCount": 0,
-    "status": "FALLBACK"
+    "url": "https://sezonlukdizi.cc",
+    "latencyMs": 396,
+    "verifiedAt": "2026-12-16T03:53:22.183Z",
+    "mirrorCount": 2,
+    "status": "ONLINE"
   },
   "webteizle": {
     "name": "WebteIzle",
-    "url": "https://webteizle3.xyz",
-    "latencyMs": 296,
-    "verifiedAt": "2026-12-15T05:33:48.937Z",
-    "mirrorCount": 2,
+    "url": "https://webteizle.info",
+    "latencyMs": 414,
+    "verifiedAt": "2026-12-16T03:53:23.107Z",
+    "mirrorCount": 3,
     "status": "ONLINE"
   },
   "yabancidizi": {
     "name": "YabanciDizi",
     "url": "https://yabancidizi.co",
     "latencyMs": 9999,
-    "verifiedAt": "2026-12-15T05:33:49.524Z",
+    "verifiedAt": "2026-12-16T03:53:23.556Z",
     "mirrorCount": 0,
     "status": "FALLBACK"
   },
   "rec": {
     "name": "RecTV API",
     "url": "https://a.prectv70.lol",
-    "latencyMs": 617,
-    "verifiedAt": "2026-12-15T05:33:50.345Z",
+    "latencyMs": 548,
+    "verifiedAt": "2026-12-16T03:53:24.290Z",
     "mirrorCount": 1,
     "status": "ONLINE"
   },
   "sinewix": {
     "name": "SineWix API",
     "url": "https://www.sinewix.com",
-    "latencyMs": 242,
-    "verifiedAt": "2026-12-15T05:33:50.588Z",
+    "latencyMs": 303,
+    "verifiedAt": "2026-12-16T03:53:24.593Z",
     "mirrorCount": 1,
     "status": "ONLINE"
   },
   "inat": {
     "name": "İnat Box API",
     "url": "https://sprboxs.bar",
-    "latencyMs": 187,
-    "verifiedAt": "2026-12-15T05:33:51.371Z",
-    "mirrorCount": 1,
+    "latencyMs": 183,
+    "verifiedAt": "2026-12-16T03:53:25.295Z",
+    "mirrorCount": 2,
     "status": "ONLINE"
   }
 }
