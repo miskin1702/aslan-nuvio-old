@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-17T19:54:46.007Z",
+  "updatedAt": "2026-12-18T15:15:39.358Z",
   "recTv": {
-    "token": null,
-    "status": "OFFLINE"
+    "token": "{\"nonce\":\"ayVOG2DjiAX7CE2_n0dJ7XrcrN7DsF1vCm8Dg8IcymslZk_-h0UN2fk3VTPWrGZ-cy9aCQ\"}",
+    "status": "ONLINE"
   },
   "sineWix": {
     "status": "ONLINE"
