@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:56:03.210Z",
+  "updatedAt": "2026-12-25T22:07:34.722Z",
   "version": "1.0.0",
   "totalChannels": 33,
   "activeChannels": 27,
@@ -21,6 +21,87 @@
           "feedSource": "M3Link Sports (Primary)",
           "feedRepo": "https://github.com/tecobaba/m3link",
           "isVerifiedLive": false
+        },
+        {
+          "url": "http://origi-jw-5.ravenclaw-house.com:80/TR-BEINSPORT1/tracks-v1a1/mono.m3u8",
+          "headers": {},
+          "latencyMs": 950,
+          "score": 25,
+          "feedSource": "IPTV Multi-Backup Sports",
+          "feedRepo": "https://github.com/berkaygulerr/IPTV",
+          "isVerifiedLive": false
+        },
+        {
+          "url": "http://rhsbjv7k.tvclub.xyz/iptv/8PLFKPYLLMZ9GW/6781/index.m3u8",
+          "headers": {},
+          "latencyMs": 950,
+          "score": 25,
+          "feedSource": "IPTV Multi-Backup Sports",
+          "feedRepo": "https://github.com/berkaygulerr/IPTV",
+          "isVerifiedLive": false
+        },
+        {
+          "url": "https://live-freeshot.mark-clark.workers.dev/?ID=beINSPORTS1TR",
+          "headers": {},
+          "latencyMs": 950,
+          "score": 25,
+          "feedSource": "IPTV Multi-Backup Sports",
+          "feedRepo": "https://github.com/berkaygulerr/IPTV",
+          "isVerifiedLive": false
+        },
+        {
+          "url": "http://95.174.71.114:80/TR-BEINSPORT1/index.m3u8",
+          "headers": {},
+          "latencyMs": 950,
+          "score": 25,
+          "feedSource": "IPTV Multi-Backup Sports",
+          "feedRepo": "https://github.com/berkaygulerr/IPTV",
+          "isVerifiedLive": false
+        },
+        {
+          "url": "https://217.30.11.74/e/6570.m3u8",
+          "headers": {},
+          "latencyMs": 950,
+          "score": 25,
+          "feedSource": "IPTV Multi-Backup Sports",
+          "feedRepo": "https://github.com/berkaygulerr/IPTV",
+          "isVerifiedLive": false
+        },
+        {
+          "url": "http://apx-me.com:8880/live/live:persian_share/Hs6guU9ziF/49218.ts",
+          "headers": {},
+          "latencyMs": 950,
+          "score": 25,
+          "feedSource": "IPTV Multi-Backup Sports",
+          "feedRepo": "https://github.com/berkaygulerr/IPTV",
+          "isVerifiedLive": false
+        },
+        {
+          "url": "https://serveranon1.online:8443/701/index.m3u8",
+          "headers": {},
+          "latencyMs": 950,
+          "score": 25,
+          "feedSource": "IPTV Multi-Backup Sports",
+          "feedRepo": "https://github.com/berkaygulerr/IPTV",
+          "isVerifiedLive": false
+        },
+        {
+          "url": "https://sporligtv600.live/restrm/cek.m3u8?u=https://h0.b4c8d3e9f1a2b7c5d58.cfd/yayint24.m3u8&a=&aa=h0.b4c8d3e9f1a2b7c5d58.cfd",
+          "headers": {},
+          "latencyMs": 950,
+          "score": 25,
+          "feedSource": "IPTV Multi-Backup Sports",
+          "feedRepo": "https://github.com/berkaygulerr/IPTV",
+          "isVerifiedLive": false
+        },
+        {
+          "url": "http://stalk.piccolo-tv.com/stream-live.php/video.m3u8?url=2621&line=country.m3u&user=bigtheory&pass=watchpiccolo-tv",
+          "headers": {},
+          "latencyMs": 950,
+          "score": 25,
+          "feedSource": "IPTV Multi-Backup Sports",
+          "feedRepo": "https://github.com/berkaygulerr/IPTV",
+          "isVerifiedLive": false
         }
       ],
       "formattedStreams": [
@@ -37,6 +118,105 @@
           },
           "latencyMs": 950,
           "sourceInfo": "M3Link Sports (Primary)"
+        },
+        {
+          "name": "⌜ ASLAN SPOR ⌟",
+          "title": "[KAYNAK 2] beIN SPORTS 1 HD (Yedek Hat)",
+          "url": "http://origi-jw-5.ravenclaw-house.com:80/TR-BEINSPORT1/tracks-v1a1/mono.m3u8",
+          "quality": "1080p",
+          "isLive": true,
+          "primary": false,
+          "headers": {},
+          "latencyMs": 950,
+          "sourceInfo": "IPTV Multi-Backup Sports"
+        },
+        {
+          "name": "⌜ ASLAN SPOR ⌟",
+          "title": "[KAYNAK 3] beIN SPORTS 1 HD (Yedek Hat)",
+          "url": "http://rhsbjv7k.tvclub.xyz/iptv/8PLFKPYLLMZ9GW/6781/index.m3u8",
+          "quality": "1080p",
+          "isLive": true,
+          "primary": false,
+          "headers": {},
+          "latencyMs": 950,
+          "sourceInfo": "IPTV Multi-Backup Sports"
+        },
+        {
+          "name": "⌜ ASLAN SPOR ⌟",
+          "title": "[KAYNAK 4] beIN SPORTS 1 HD (Yedek Hat)",
+          "url": "https://live-freeshot.mark-clark.workers.dev/?ID=beINSPORTS1TR",
+          "quality": "1080p",
+          "isLive": true,
+          "primary": false,
+          "headers": {},
+          "latencyMs": 950,
+          "sourceInfo": "IPTV Multi-Backup Sports"
+        },
+        {
+          "name": "⌜ ASLAN SPOR ⌟",
+          "title": "[KAYNAK 5] beIN SPORTS 1 HD (Yedek Hat)",
+          "url": "http://95.174.71.114:80/TR-BEINSPORT1/index.m3u8",
+          "quality": "1080p",
+          "isLive": true,
+          "primary": false,
+          "headers": {},
+          "latencyMs": 950,
+          "sourceInfo": "IPTV Multi-Backup Sports"
+        },
+        {
+          "name": "⌜ ASLAN SPOR ⌟",
+          "title": "[KAYNAK 6] beIN SPORTS 1 HD (Yedek Hat)",
+          "url": "https://217.30.11.74/e/6570.m3u8",
+          "quality": "1080p",
+          "isLive": true,
+          "primary": false,
+          "headers": {},
+          "latencyMs": 950,
+          "sourceInfo": "IPTV Multi-Backup Sports"
+        },
+        {
+          "name": "⌜ ASLAN SPOR ⌟",
+          "title": "[KAYNAK 7] beIN SPORTS 1 HD (Yedek Hat)",
+          "url": "http://apx-me.com:8880/live/live:persian_share/Hs6guU9ziF/49218.ts",
+          "quality": "1080p",
+          "isLive": true,
+          "primary": false,
+          "headers": {},
+          "latencyMs": 950,
+          "sourceInfo": "IPTV Multi-Backup Sports"
+        },
+        {
+          "name": "⌜ ASLAN SPOR ⌟",
+          "title": "[KAYNAK 8] beIN SPORTS 1 HD (Yedek Hat)",
+          "url": "https://serveranon1.online:8443/701/index.m3u8",
+          "quality": "1080p",
+          "isLive": true,
+          "primary": false,
+          "headers": {},
+          "latencyMs": 950,
+          "sourceInfo": "IPTV Multi-Backup Sports"
+        },
+        {
+          "name": "⌜ ASLAN SPOR ⌟",
+          "title": "[KAYNAK 9] beIN SPORTS 1 HD (Yedek Hat)",
+          "url": "https://sporligtv600.live/restrm/cek.m3u8?u=https://h0.b4c8d3e9f1a2b7c5d58.cfd/yayint24.m3u8&a=&aa=h0.b4c8d3e9f1a2b7c5d58.cfd",
+          "quality": "1080p",
+          "isLive": true,
+          "primary": false,
+          "headers": {},
+          "latencyMs": 950,
+          "sourceInfo": "IPTV Multi-Backup Sports"
+        },
+        {
+          "name": "⌜ ASLAN SPOR ⌟",
+          "title": "[KAYNAK 10] beIN SPORTS 1 HD (Yedek Hat)",
+          "url": "http://stalk.piccolo-tv.com/stream-live.php/video.m3u8?url=2621&line=country.m3u&user=bigtheory&pass=watchpiccolo-tv",
+          "quality": "1080p",
+          "isLive": true,
+          "primary": false,
+          "headers": {},
+          "latencyMs": 950,
+          "sourceInfo": "IPTV Multi-Backup Sports"
         }
       ]
     },
@@ -1029,11 +1209,11 @@
         {
           "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_720p.m3u8",
           "headers": {},
-          "latencyMs": 2778,
-          "score": 50,
+          "latencyMs": 950,
+          "score": 25,
           "feedSource": "ByteFixRepairs Turk IPTV",
           "feedRepo": "https://gist.github.com/ByteFixRepairs",
-          "isVerifiedLive": true
+          "isVerifiedLive": false
         },
         {
           "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8",
@@ -1048,13 +1228,13 @@
       "formattedStreams": [
         {
           "name": "⌜ ASLAN SPOR ⌟",
-          "title": "[★ EN İYİ PERFORMANS] A SPOR (2778ms - 1080p)",
+          "title": "[★ EN İYİ PERFORMANS] A SPOR (Yedek Hat)",
           "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_720p.m3u8",
           "quality": "1080p",
           "isLive": true,
           "primary": true,
           "headers": {},
-          "latencyMs": 2778,
+          "latencyMs": 950,
           "sourceInfo": "ByteFixRepairs Turk IPTV"
         },
         {
@@ -1077,25 +1257,65 @@
       "logo": "https://picon.pics/TR/Spor/Tv8bucuk.png",
       "streams": [
         {
+          "url": "http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48862",
+          "headers": {},
+          "latencyMs": 950,
+          "score": 25,
+          "feedSource": "IPTV Multi-Backup Sports",
+          "feedRepo": "https://github.com/berkaygulerr/IPTV",
+          "isVerifiedLive": false
+        },
+        {
+          "url": "http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48864",
+          "headers": {},
+          "latencyMs": 950,
+          "score": 25,
+          "feedSource": "IPTV Multi-Backup Sports",
+          "feedRepo": "https://github.com/berkaygulerr/IPTV",
+          "isVerifiedLive": false
+        },
+        {
           "url": "https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web",
           "headers": {},
-          "latencyMs": 2999,
-          "score": 50,
+          "latencyMs": 950,
+          "score": 25,
           "feedSource": "ByteFixRepairs Turk IPTV",
           "feedRepo": "https://gist.github.com/ByteFixRepairs",
-          "isVerifiedLive": true
+          "isVerifiedLive": false
         }
       ],
       "formattedStreams": [
         {
           "name": "⌜ ASLAN SPOR ⌟",
-          "title": "[★ EN İYİ PERFORMANS] TV8.5 (2999ms - 1080p)",
-          "url": "https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web",
+          "title": "[★ EN İYİ PERFORMANS] TV8.5 (Yedek Hat)",
+          "url": "http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48862",
           "quality": "1080p",
           "isLive": true,
           "primary": true,
           "headers": {},
-          "latencyMs": 2999,
+          "latencyMs": 950,
+          "sourceInfo": "IPTV Multi-Backup Sports"
+        },
+        {
+          "name": "⌜ ASLAN SPOR ⌟",
+          "title": "[KAYNAK 2] TV8.5 (Yedek Hat)",
+          "url": "http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48864",
+          "quality": "1080p",
+          "isLive": true,
+          "primary": false,
+          "headers": {},
+          "latencyMs": 950,
+          "sourceInfo": "IPTV Multi-Backup Sports"
+        },
+        {
+          "name": "⌜ ASLAN SPOR ⌟",
+          "title": "[KAYNAK 3] TV8.5 (Yedek Hat)",
+          "url": "https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web",
+          "quality": "1080p",
+          "isLive": true,
+          "primary": false,
+          "headers": {},
+          "latencyMs": 950,
           "sourceInfo": "ByteFixRepairs Turk IPTV"
         }
       ]
